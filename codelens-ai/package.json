@@ -1,0 +1,23 @@
+{
+  "name": "codelens-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CodeLens AI — AI-powered code review and codebase intelligence platform",
+  "workspaces": [
+    "packages/types",
+    "packages/ui",
+    "packages/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=packages/web",
+    "build": "npm run build --workspace=packages/web",
+    "start": "npm run start --workspace=packages/web",
+    "lint": "npm run lint --workspace=packages/web",
+    "type-check": "npm run type-check --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}

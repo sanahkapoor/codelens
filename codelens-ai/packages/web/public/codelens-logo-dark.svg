@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Outer lens ring -->
+  <circle cx="14" cy="14" r="10" stroke="#F59520" stroke-width="2.2" fill="none"/>
+  <!-- Inner lens gleam -->
+  <circle cx="14" cy="14" r="5.5" stroke="#F59520" stroke-width="1.4" fill="none" opacity="0.5"/>
+  <!-- Cross-hair tick marks -->
+  <line x1="14" y1="2" x2="14" y2="5" stroke="#F59520" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="14" y1="23" x2="14" y2="26" stroke="#F59520" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="2" y1="14" x2="5" y2="14" stroke="#F59520" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="23" y1="14" x2="26" y2="14" stroke="#F59520" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Search handle -->
+  <line x1="22" y1="22" x2="29.5" y2="29.5" stroke="#F59520" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Center dot -->
+  <circle cx="14" cy="14" r="2" fill="#F59520"/>
+</svg>

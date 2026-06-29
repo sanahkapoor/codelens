@@ -1,0 +1,15 @@
+/*
+ * packages/web â€” global stylesheet.
+ *
+ * Tokens, base styles, prose and graph theming live in
+ * `@repowise-dev/ui/styles.css`. App-specific overrides go below the import.
+ */
+
+@import "@repowise-dev/ui/styles.css";
+
+/* CodeLens AI: override serif font token to use system fonts.
+   The Lora Google Font was removed to allow offline/CI builds.
+   The wiki reading surface uses Georgia as its serif fallback. */
+:root {
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+}
